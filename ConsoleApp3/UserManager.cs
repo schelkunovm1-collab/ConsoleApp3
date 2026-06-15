@@ -6,6 +6,7 @@ namespace ConsoleApp3
     {
         private List<string> _users = new List<string>();
         private int _count;
+        private string _lastUser;
 
         public void AddUser(string username)
         {
