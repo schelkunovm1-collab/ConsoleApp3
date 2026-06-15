@@ -1,2 +1,3 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿var manager = new ConsoleApp3.UserManager();
+manager.AddUser("test");
+Console.WriteLine(manager.RemoveUser("test")); // Должно вывести True
